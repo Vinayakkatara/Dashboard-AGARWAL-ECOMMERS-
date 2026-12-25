@@ -1,11 +1,9 @@
 # E-Commerce Sales Analysis Dashboard – Power BI
 Project Learnings :-  Created interactive dashboard to track and analyze online sales data  Used complex parameters to drill down in worksheet and customization using filters and slicers  Created connections, join new tables, calculations to manipulate data and enable user driven parameters for visualizations.
-E-Commerce Sales Analysis Dashboard – Power BI
 
-Project Overview
-This project focuses on analyzing E-Commerce sales data using Microsoft Power BI. An interactive dashboard has been developed to track sales performance, profit, quantity, customer behavior, product categories, and payment methods.
+Project Overview:-  This project focuses on analyzing E-Commerce sales data using Microsoft Power BI. An interactive dashboard has been developed to track sales performance, profit, quantity, customer behavior, product categories, and payment methods.
 
-Project Workflow
+Project Workflow :- 
 Data Loading: Imported E-Commerce sales data into Power BI.
 Data Transformation: Cleaned and transformed the data using Power Query.
 Data Modeling: Created relationships between Details and Orders tables.
@@ -31,5 +29,5 @@ Data Visualization
 Project Screenshots
 Dashboard, Data View, and Model View screenshots are included in this repository.
 
-Objective
+Objective :- 
 To transform raw E-Commerce data into meaningful business insights through data cleaning, data modeling, and interactive visualization using Power BI.
